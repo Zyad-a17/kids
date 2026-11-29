@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US Brand Kids – Little Moments, Big Adventures</title>
+<meta name="description" content="Comfortable, playful and carefully chosen clothes, gifts and toys for little ones.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐘</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#164a73;--bg:#f3f8f4;--sky:#dcebf7;--sun:#f6c445;--red:#e8564a;--ink:#26384a;--mut:#6b7c8c;--r:22px}
+*{box-sizing:border-box;margin:0}
+body{font-family:Nunito,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+img{max-width:100%}button{font:inherit;cursor:pointer}
+a{color:inherit;text-decoration:none}
+.w{max-width:1120px;margin:0 auto;padding:0 18px}
+.top{background:var(--sky);text-align:center;font-size:.8rem;font-weight:700;color:var(--navy);padding:6px}
+header{position:sticky;top:0;z-index:20;padding:10px 0;background:linear-gradient(var(--bg),transparent)}
+.nav{display:flex;align-items:center;gap:18px;background:#fff;border-radius:var(--r);padding:10px 18px;box-shadow:0 6px 22px #164a7320}
+.logo{font-weight:800;font-size:1.25rem;color:var(--navy)}.logo b{color:var(--red)}
+.nav nav{display:flex;gap:6px;margin:0 auto;flex-wrap:wrap}
+.nav nav a{padding:6px 14px;border-radius:99px;font-weight:700;font-size:.9rem}
+.nav nav a:hover{background:var(--sky)}
+.cartb{position:relative;background:var(--sky);border:0;border-radius:99px;padding:8px 14px;font-weight:800;color:var(--navy)}
+.cartb i{background:var(--red);color:#fff;border-radius:99px;font-style:normal;font-size:.72rem;padding:1px 7px;margin-left:4px}
+.hero{margin-top:10px;border-radius:30px;background:linear-gradient(120deg,#cfe3f4,#e6f1fa 55%,#f7e9c9);display:grid;grid-template-columns:1.1fr 1fr;align-items:center;overflow:hidden;min-height:340px}
+.hero .t{padding:40px}
+.hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;color:var(--navy)}
+.hero h1 u{text-decoration-color:var(--red);text-decoration-thickness:4px;text-underline-offset:6px}
+.hero p{color:var(--mut);margin:14px 0 22px;max-width:380px}
+.hero .im{height:100%;min-height:260px;display:grid;place-items:center;font-size:7rem}
+.hero .im img{width:100%;height:100%;object-fit:cover}
+.btn{background:var(--navy);color:#fff;border:0;border-radius:99px;padding:10px 20px;font-weight:800}
+.btn:hover{background:#0f3a5c}.btn:disabled{background:#b8c4ce;cursor:not-allowed}
+.btn.l{background:#fff;color:var(--navy);box-shadow:0 2px 8px #0002}
+.btn.s{padding:6px 12px;font-size:.8rem}.btn.r{background:var(--red)}
+section{padding:46px 0 10px}
+h2{font-size:1.9rem;color:var(--navy);margin-bottom:6px}
+.sub{color:var(--mut);margin-bottom:18px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 20px}
+.chip{border:0;background:#fff;border-radius:99px;padding:7px 16px;font-weight:700;color:var(--navy);box-shadow:0 2px 8px #164a7318}
+.chip.on{background:var(--navy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:#fff;border-radius:var(--r);padding:12px;box-shadow:0 8px 24px #164a7318;position:relative;display:flex;flex-direction:column}
+.card .im{aspect-ratio:1;border-radius:16px;background:#eef3ee;display:grid;place-items:center;font-size:4.5rem;overflow:hidden;position:relative}
+.card .im img{width:100%;height:100%;object-fit:cover}
+.card small{color:var(--mut);margin-top:10px;font-weight:700;font-size:.75rem}
+.card h3{font-size:1rem;color:var(--navy);margin:2px 0}
+.pr{font-weight:800;margin-bottom:10px}.pr s{color:var(--mut);font-weight:600;font-size:.85rem}
+.card .btn{margin-top:auto;width:100%}
+.bd{position:absolute;top:20px;left:20px;z-index:2;background:var(--sun);border-radius:99px;font-size:.7rem;font-weight:800;padding:2px 10px}
+.so{position:absolute;inset:0;background:#ffffffb8;display:grid;place-items:center;color:var(--red);font-size:1.2rem}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.cat{border:0;border-radius:var(--r);padding:26px 18px;text-align:left;font-size:3rem;box-shadow:0 8px 24px #164a7318}
+.cat span{display:block;font-size:1.05rem;font-weight:800;color:var(--navy)}
+.offer{background:linear-gradient(120deg,#cfe8c8,#e3f2d5);border-radius:30px;padding:36px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.offer b.tag{display:inline-block;background:var(--red);color:#fff;border-radius:99px;padding:4px 16px;font-size:1.2rem;margin-bottom:10px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.why div{background:#fff;border-radius:var(--r);padding:22px;text-align:center;box-shadow:0 8px 24px #164a7318}
+.why em{font-style:normal;font-size:2rem;display:block}.why h4{color:var(--navy)}.why p{font-size:.85rem;color:var(--mut)}
+.brands{overflow:hidden;white-space:nowrap;color:var(--mut);font-weight:800;padding:26px 0}
+.brands div{display:inline-block;animation:mq 28s linear infinite}.brands span{margin:0 26px}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.brands div{animation:none}}
+.news{background:var(--sky);border-radius:30px;padding:30px;margin:30px 0;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+input,select,textarea{font:inherit;border:2px solid #d5e0e8;border-radius:14px;padding:9px 12px;width:100%;background:#fff}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid var(--sun)}
+footer{padding:20px 0 40px;font-size:.9rem;color:var(--mut)}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+footer h5{color:var(--navy);margin-bottom:6px}
+/* overlays */
+.ov{position:fixed;inset:0;background:#0f2a3f88;z-index:50;display:none;justify-content:flex-end}
+.ov.on{display:flex}
+.panel{background:#fff;width:min(440px,100%);height:100%;overflow:auto;padding:22px}
+.modal{margin:auto;border-radius:26px;width:min(480px,94%);height:auto;max-height:92vh}
+#adm .panel{width:min(1000px,100%)}
+.row{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #e6edf2}
+.row .th{width:52px;height:52px;border-radius:12px;background:#eef3ee;display:grid;place-items:center;font-size:1.6rem;overflow:hidden;flex:none}
+.row .th img{width:100%;height:100%;object-fit:cover}.row .g{flex:1;min-width:0}
+.qty button{border:0;background:var(--sky);border-radius:50%;width:26px;height:26px;font-weight:800}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.f .full{grid-column:1/-1}
+.f label{font-size:.78rem;font-weight:800;color:var(--navy)}
+.tabs{display:flex;gap:8px;margin:12px 0}
+.pill{font-size:.72rem;font-weight:800;border-radius:99px;padding:2px 10px;background:var(--sky)}
+.pill.red{background:#fde0dd;color:var(--red)}.pill.grn{background:#d9f1d8}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 22px;border-radius:99px;font-weight:700;z-index:99;display:none}
+.pvg{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.big{aspect-ratio:1;border-radius:16px;background:#eef3ee;display:grid;place-items:center;font-size:6rem;overflow:hidden;position:relative}
+.big img{width:100%;height:100%;object-fit:cover}
+.thumbs{display:flex;gap:8px;margin:8px 0;flex-wrap:wrap}.thumbs img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+.pvg label{font-size:.78rem;font-weight:800;color:var(--navy);display:block;margin-top:10px}
+.card h3[data-a],.card .im[data-a]{cursor:pointer}
+@media(max-width:760px){.pvg{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.hero .im{min-height:180px}.nav nav{display:none}.f{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<!--
+=====================  SETUP  =====================
+1) Demo mode (default): data is kept in THIS browser only (localStorage). Good for testing.
+2) Real store: create a free Firebase project, enable Firestore + Authentication (Email/Password),
+   create the admin user, paste the web config below in CFG.firebase and publish the Firestore rules
+   from README (see chat). Then everyone sees the same products and orders reach the admin.
+===================================================== -->
+<script>
+const CFG={
+  name:"US Brand Kids",
+  cur:"$",
+  shipping:0,             // flat shipping fee added to every order (0 = free shipping)
+  whatsapp:"201020328707",          // e.g. "201001234567" – optional, opens order on WhatsApp after checkout
+  demoPass:"admin123",    // demo-mode admin password (CHANGE IT; only used when firebase is null)
+  firebase:{apiKey:"AIzaSyA_gLEaZyi7ETADUR784ILPMjvKff-malU",authDomain:"test-304e4.firebaseapp.com",projectId:"test-304e4",storageBucket:"test-304e4.firebasestorage.app",messagingSenderId:"608891973515",appId:"1:608891973515:web:87c729222152100f6e098e"}           // paste your config object here, e.g. {apiKey:"...",authDomain:"...",projectId:"...",appId:"..."}
+};
+</script>
+
+<div class="top">New season is here — discover the Little Adventures collection</div>
+<header><div class="w"><div class="nav">
+  <a href="#" class="logo">🐘 US Brand <b>Kids</b></a>
+  <nav><a href="#shop" data-cat="all">Shop</a><a href="#shop" data-cat="girls">Girls</a><a href="#shop" data-cat="boys">Boys</a><a href="#shop" data-cat="baby">Baby</a><a href="#gifts">Gifts</a><a href="#shop" data-cat="sale">Offers</a></nav>
+  <button class="cartb" data-a="cart" aria-label="Open cart">🛍 Cart<i id="cc">0</i></button>
+</div></div></header>
+
+<main class="w">
+  <div class="hero">
+    <div class="t"><h1>Little Moments,<br><u>Big Adventures</u></h1>
+      <p>Discover a world of fun, style, and endless possibilities for your little one.</p>
+      <a class="btn" href="#shop">Shop now</a> <a class="btn l" href="#gifts">Explore gifts</a></div>
+    <div class="im"><span>👧👦</span><img src="hero.jpg" alt="" onload="this.previousElementSibling.remove()" onerror="this.remove()"></div>
+  </div>
+
+  <section id="shop"><h2>Shop</h2><p class="sub">Fresh pieces for every little adventure.</p>
+    <div class="chips" id="chips"></div><div class="grid" id="grid"></div></section>
+
+  <section><h2>Shop by category</h2><div class="cats" id="cats"></div></section>
+
+  <section><div class="offer"><div><b class="tag">Up to 30% off</b><h2>Summer Play Days Sale</h2><p class="sub">Breezy dresses, polos and playtime must-haves.</p><button class="btn" data-a="sale">Shop the sale</button></div><div style="font-size:5rem">☀️👗</div></div></section>
+
+  <section id="gifts"><h2>Gift collections</h2><p class="sub">Ready to give for baby showers, birthdays and every “just because”.</p><div class="grid" id="gg"></div></section>
+
+  <section><h2>Why choose us</h2><div class="why">
+    <div><em>🛡️</em><h4>Quality you can trust</h4><p>Durable fabrics, tested for everyday play.</p></div>
+    <div><em>🌿</em><h4>Comfort first</h4><p>Soft, breathable materials that move with growing bodies.</p></div>
+    <div><em>✨</em><h4>Playful style</h4><p>Cheerful colors and timeless shapes kids love to wear.</p></div>
+    <div><em>💝</em><h4>Carefully selected</h4><p>Every piece is hand-picked by parents, for parents.</p></div></div></section>
+
+  <div class="brands"><div id="br"></div></div>
+
+  <div class="news"><div><h2 style="font-size:1.4rem">Be the first to see what’s new</h2><p class="sub" style="margin:0">New arrivals and special offers straight to your inbox.</p></div>
+    <form id="nl" style="display:flex;gap:8px;flex:1;min-width:260px;max-width:420px"><input type="email" required placeholder="Your email address"><button class="btn">Subscribe</button></form></div>
+</main>
+
+<footer><div class="w">
+  <div><div class="logo">🐘 US Brand <b>Kids</b></div><p>Playful, comfortable and carefully chosen<br>pieces for little ones.</p></div>
+  <div><h5>Shopping</h5><a href="#shop">New arrivals</a><br><a href="#shop">Boys</a><br><a href="#gifts">Gifts</a></div>
+  <div><h5>Contact</h5><p id="ct">Cash on delivery · Easy returns</p><a href="#admin" style="font-size:.75rem">Store admin</a></div>
+</div><div class="w" style="margin-top:14px">© <span id="yr"></span> US Brand Kids. All rights reserved.</div></footer>
+
+<!-- Cart -->
+<div class="ov" id="cartov"><div class="panel"><div class="row" style="border:0"><h2 style="flex:1;margin:0">Your cart</h2><button class="btn s l" data-a="close">✕</button></div><div id="cl"></div></div></div>
+<!-- Checkout -->
+<div class="ov" id="co"><div class="panel modal"><h2>Checkout</h2><p class="sub">No account needed. Pay when your order arrives.</p>
+ <form id="cf"><div class="f"><div class="full"><label>Full name</label><input name="name" required></div>
+ <div><label>Phone</label><input name="phone" type="tel" required></div><div><label>City</label><input name="city" required></div>
+ <div class="full"><label>Delivery address</label><textarea name="address" rows="2" required></textarea></div>
+ <div class="full"><label>Notes (optional)</label><input name="notes"></div></div>
+ <p id="ctot" style="font-weight:800;margin-bottom:10px"></p><button class="btn">Place order</button> <button type="button" class="btn l" data-a="close">Cancel</button></form></div></div>
+<!-- Order review -->
+<div class="ov" id="rv"><div class="panel modal" id="rvb"></div></div>
+<!-- Product details -->
+<div class="ov" id="pv"><div class="panel modal" id="pvb" style="width:min(780px,94%)"></div></div>
+<!-- Admin -->
+<div class="ov" id="adm"><div class="panel" id="ap"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $$=s=>[...document.querySelectorAll(s)], money=n=>CFG.cur+(+n).toFixed(2);
+const ls=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const DEFCATS=[{id:'girls',e:'👗',n:'Girls'},{id:'boys',e:'👖',n:'Boys'},{id:'baby',e:'🍼',n:'Baby'},{id:'toys',e:'🧸',n:'Toys'},{id:'gifts',e:'🎁',n:'Gifts'}];let CATS={};const setCats=a=>{CATS={};a.forEach(c=>CATS[c.id]=[c.e,c.n])};setCats(DEFCATS);
+let CL=DEFCATS,P=[],O=[],cart=ls('cart',[]),filter='all',isAdmin=false,tab='products',editing=null,db=null,auth=null;
+
+/* ---------- data layer (Firebase or localStorage) ---------- */
+const SEED=[
+ {name:"Harbor Stripe Knit Sweater",price:42,cat:"girls",age:"Ages 4–6 yrs",badge:"Best seller",emoji:"🧶"},
+ {name:"Little Explorer Denim Overalls",price:38,cat:"boys",age:"Ages 6–36 mos",badge:"New",emoji:"👖"},
+ {name:"Puddle Jumper Raincoat",price:56,old:79.99,cat:"boys",age:"Ages 3–10 yrs",badge:"-30%",emoji:"🧥"},
+ {name:"Sunny Day Knit Cardigan",price:44,cat:"girls",age:"Ages 2–8 yrs",badge:"Best seller",emoji:"🌼"},
+ {name:"Soft Organic Romper",price:29,cat:"baby",age:"0–12 mos",emoji:"👶"},
+ {name:"Wooden Stacking Toy",price:24,cat:"toys",age:"Ages 1+",emoji:"🧸"},
+ {name:"Newborn Welcome Gift Box",price:89,cat:"gifts",age:"Gift set",badge:"Gift set",emoji:"🎁"},
+ {name:"Birthday Surprise Set",price:74,cat:"gifts",age:"Gift set",badge:"Gift set",emoji:"🎂"},
+ {name:"Ellie the Plush Elephant",price:32,cat:"gifts",age:"Gift set",badge:"Gift set",emoji:"🐘"}
+].map((p,i)=>({desc:'Soft, comfortable and made for everyday play.',details:'100% cotton · Machine washable',sizes:p.cat=='baby'?'0-3M,3-6M,6-12M':['girls','boys'].includes(p.cat)?'2Y,4Y,6Y,8Y':'',colors:'',stock:'',...p,id:'p'+(i+1),soldOut:false}));
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const S={
+ async products(){ if(db){const s=await db.collection('products').get();return s.docs.map(d=>({...d.data(),id:d.id}))}
+   let p=ls('products',null); if(!p){p=SEED;localStorage.setItem('products',JSON.stringify(p))} return p},
+ async save(p){ if(db){const {id,...r}=p;await db.collection('products').doc(id).set(r)} else {const a=ls('products',[]),i=a.findIndex(x=>x.id==p.id);i<0?a.push(p):a[i]=p;localStorage.setItem('products',JSON.stringify(a))}},
+ async del(id){ if(db) await db.collection('products').doc(id).delete(); else localStorage.setItem('products',JSON.stringify(ls('products',[]).filter(x=>x.id!=id)))},
+ async cats(){ if(db){const d=await db.collection('settings').doc('main').get();return d.exists&&d.data().cats||DEFCATS} return ls('cats',DEFCATS)},
+ async saveCats(a){ if(db) await db.collection('settings').doc('main').set({cats:a}); else localStorage.setItem('cats',JSON.stringify(a))},
+ async addOrder(o){ if(db) await db.collection('orders').add(o); else {const a=ls('orders',[]);a.unshift({...o,id:uid()});localStorage.setItem('orders',JSON.stringify(a))}},
+ async orders(){ if(db){const s=await db.collection('orders').orderBy('date','desc').get();return s.docs.map(d=>({...d.data(),id:d.id}))} return ls('orders',[])},
+ async setOrder(id,st){ if(db) await db.collection('orders').doc(id).update({status:st}); else localStorage.setItem('orders',JSON.stringify(ls('orders',[]).map(o=>o.id==id?{...o,status:st}:o)))},
+ async delOrder(id){ if(db) await db.collection('orders').doc(id).delete(); else localStorage.setItem('orders',JSON.stringify(ls('orders',[]).filter(o=>o.id!=id)))}
+};
+const loadJS=u=>new Promise((r,j)=>{const s=document.createElement('script');s.src=u;s.onload=r;s.onerror=j;document.head.appendChild(s)});
+async function init(){
+ if(CFG.firebase){try{const v='https://www.gstatic.com/firebasejs/10.12.2/firebase-';
+  for(const m of['app','auth','firestore'])await loadJS(v+m+'-compat.js');
+  firebase.initializeApp(CFG.firebase);db=firebase.firestore();auth=firebase.auth();
+  auth.onAuthStateChanged(u=>{isAdmin=!!u;if(location.hash=='#admin')openAdmin()})}catch(e){console.error(e);toast('Could not connect to the store database')}}
+ try{P=await S.products();CL=await S.cats();setCats(CL)}catch(e){console.error(e);toast('Could not load products')}
+ render();route();
+}
+
+/* ---------- storefront ---------- */
+const toast=m=>{const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t._t);t._t=setTimeout(()=>t.style.display='none',2600)};
+const imgs=p=>p.imgs&&p.imgs.length?p.imgs:(p.img?[p.img]:[]);
+const out=p=>p.soldOut||(p.stock!=null&&p.stock!==''&&+p.stock<1);
+const maxq=p=>p.stock==null||p.stock===''?99:+p.stock;
+const list=v=>String(v||'').split(',').map(x=>x.trim()).filter(Boolean);
+const catn=p=>(CATS[p.cat]||[])[1]||'';
+const readForm=p=>{const f=new FormData($('#pf'));return Object.assign(p,{name:(f.get('name')||'').trim(),desc:f.get('desc'),details:f.get('details'),price:+f.get('price'),old:+f.get('old')||0,cat:f.get('cat'),age:f.get('age'),sizes:f.get('sizes'),colors:f.get('colors'),stock:f.get('stock'),badge:f.get('badge'),emoji:f.get('emoji'),soldOut:f.get('soldOut')=='on'})};
+const card=p=>`<article class="card">${p.badge?`<span class="bd">${esc(p.badge)}</span>`:''}<div class="im" data-a="view" data-id="${p.id}">${imgs(p)[0]?`<img src="${imgs(p)[0]}" alt="${esc(p.name)}" loading="lazy">`:`<span>${p.emoji||'👕'}</span>`}${out(p)?'<b class="so">Sold out</b>':''}</div><small>${esc(p.age||'')}</small><h3 data-a="view" data-id="${p.id}">${esc(p.name)}</h3><p class="pr">${money(p.price)} ${+p.old>0?`<s>${money(p.old)}</s>`:''}</p><button class="btn" ${out(p)?'disabled':''} data-a="${list(p.sizes).length||list(p.colors).length?'view':'add'}" data-id="${p.id}">${out(p)?'Sold out':list(p.sizes).length||list(p.colors).length?'Choose options':'Add to cart'}</button></article>`;
+function render(){
+ const list=P.filter(p=>p.cat!='gifts'||filter=='gifts'||filter=='all'||filter=='sale').filter(p=>filter=='all'||(filter=='sale'?+p.old>0:p.cat==filter));
+ $('#chips').innerHTML=[['all','All'],...Object.entries(CATS).map(([k,v])=>[k,v[1]]),['sale','Offers']].map(([k,l])=>`<button class="chip ${filter==k?'on':''}" data-a="filter" data-id="${k}">${l}</button>`).join('');
+ $('#grid').innerHTML=list.map(card).join('')||'<p class="sub">Nothing here yet. Check back soon!</p>';
+ $('#gg').innerHTML=P.filter(p=>p.cat=='gifts').map(card).join('')||'<p class="sub">Gift sets are coming soon.</p>';
+ $('#cats').innerHTML=Object.entries(CATS).filter(([k])=>k!='gifts').map(([k,v],i)=>`<button class="cat" style="background:${['#fbe3d8','#dcebf7','#f6ecd2','#dfeedc'][i%4]}" data-a="filter" data-id="${k}">${v[0]}<span>${v[1]} collection</span><small>${P.filter(p=>p.cat==k).length} items</small></button>`).join('');
+ cartUI();
+}
+function cartUI(){
+ cart=cart.filter(c=>{const p=P.find(x=>x.id==c.id);return p&&!out(p)});localStorage.setItem('cart',JSON.stringify(cart));
+ $('#cc').textContent=cart.reduce((a,c)=>a+c.q,0);
+ const tot=cart.reduce((a,c)=>a+c.q*P.find(p=>p.id==c.id).price,0);
+ $('#cl').innerHTML=cart.length?cart.map((c,i)=>{const p=P.find(x=>x.id==c.id);return `<div class="row"><div class="th">${imgs(p)[0]?`<img src="${imgs(p)[0]}" alt="">`:p.emoji||'👕'}</div><div class="g"><b>${esc(p.name)}</b><br><small>${[c.s,c.c].filter(Boolean).map(esc).join(' / ')} ${money(p.price)}</small></div><div class="qty"><button data-a="dec" data-id="${i}">−</button> <b>${c.q}</b> <button data-a="inc" data-id="${i}">+</button></div></div>`}).join('')+`<p style="font-weight:800;margin:16px 0">Total: ${money(tot)}</p><button class="btn" data-a="checkout">Checkout</button>`:'<p class="sub" style="margin-top:20px">Your cart is empty. Add something your little one will love.</p>';
+ $('#ctot').textContent='Total to pay on delivery'+(+CFG.shipping?' (shipping included)':'')+': '+money(tot+(+CFG.shipping||0));
+}
+const act={
+ add(id,_,o={}){const p=P.find(x=>x.id==id);if(!p||out(p))return;const s=o.s||'',c=o.c||'',it=cart.find(x=>x.id==id&&x.s==s&&x.c==c);if(it){if(it.q>=maxq(p))return toast('Only '+maxq(p)+' in stock');it.q++}else cart.push({id,q:1,s,c});cartUI();toast('Added to cart')},
+ inc(i){const c=cart[i],p=P.find(x=>x.id==c.id);if(c.q>=maxq(p))return toast('Only '+maxq(p)+' in stock');c.q++;cartUI()},
+ dec(i){if(--cart[i].q<1)cart.splice(+i,1);cartUI()},
+ view(id){const p=P.find(x=>x.id==id);if(!p)return;const im=imgs(p),sz=list(p.sizes),co=list(p.colors),low=!out(p)&&p.stock!==''&&p.stock!=null&&+p.stock<6;
+  $('#pvb').innerHTML=`<div style="text-align:right"><button class="btn s l" data-a="close">✕</button></div><div class="pvg"><div><div class="big" id="mainim">${im[0]?`<img src="${im[0]}" alt="${esc(p.name)}">`:`<span>${p.emoji||'👕'}</span>`}${out(p)?'<b class="so">Sold out</b>':''}</div>${im.length>1?`<div class="thumbs">${im.map(u=>`<img src="${u}" data-a="swap" alt="">`).join('')}</div>`:''}</div>
+  <div><small>${esc(catn(p))} ${p.age?'· '+esc(p.age):''}</small><h2>${esc(p.name)}</h2><p class="pr" style="font-size:1.3rem">${money(p.price)} ${+p.old>0?`<s>${money(p.old)}</s>`:''}</p>
+  ${p.desc?`<p>${esc(p.desc)}</p>`:''}${p.details?`<p class="sub" style="margin-top:8px">${esc(p.details)}</p>`:''}
+  ${sz.length?`<label>Size</label><select id="osz">${sz.map(x=>`<option>${esc(x)}</option>`).join('')}</select>`:''}${co.length?`<label>Color</label><select id="oco">${co.map(x=>`<option>${esc(x)}</option>`).join('')}</select>`:''}
+  ${low?`<p style="color:var(--red);font-weight:800;margin-top:10px">Only ${p.stock} left</p>`:''}<button class="btn" style="margin-top:14px" ${out(p)?'disabled':''} data-a="addv" data-id="${p.id}">${out(p)?'Sold out':'Add to cart'}</button></div></div>`;$('#pv').classList.add('on')},
+ swap(_,b){$('#mainim').innerHTML=`<img src="${b.src}" alt="">`},
+ addv(id){act.add(id,0,{s:$('#osz')?.value,c:$('#oco')?.value});act.close()},
+ cart(){$('#cartov').classList.add('on')},
+ close(){$$('.ov').forEach(o=>o!=$('#adm')&&o.classList.remove('on'))},
+ filter(id){filter=id;render();$('#shop').scrollIntoView({behavior:'smooth'})},
+ sale(){act.filter('sale')},
+ checkout(){act.close();$('#co').classList.add('on')},
+ /* admin */
+ atab(id){tab=id;editing=null;adminUI()},
+ edit(id){const p=P.find(x=>x.id==id);editing=p?{...p,imgs:[...imgs(p)]}:{imgs:[]};adminUI();$('#ap').scrollTo(0,0)},
+ newp(){editing={imgs:[]};adminUI()},
+ backco(){act.close();$('#co').classList.add('on')},
+ async confirmorder(){const o=pend;if(!o)return;
+  if(CFG.whatsapp){const m=`أهلاً 👋 عايز أأكد الأوردر\nرقم الطلب: #${o.no}\nالاسم: ${o.name}\nالتليفون: ${o.phone}\nالعنوان: ${o.city} – ${o.address}\n\nالمنتجات:\n`+o.items.map(i=>`${i.q}× ${i.name}${i.size?' ('+i.size+')':''}${i.color?' – '+i.color:''} — ${money(i.price*i.q)}`).join('\n')+(o.shipping?`\nالشحن: ${money(o.shipping)}`:'')+`\nالإجمالي: ${money(o.total)} (الدفع عند الاستلام)`+(o.notes?`\nملاحظات: ${o.notes}`:'');
+   window.open('https://wa.me/'+CFG.whatsapp+'?text='+encodeURIComponent(m),'_blank')}
+  try{await S.addOrder(o)}catch(err){console.error(err);return toast('Could not save the order. Please try again.')}
+  cart=[];pend=null;cartUI();$('#cf').reset();act.close();toast('Thank you! Your order #'+o.no+' was placed.')},
+ rmimg(i){readForm(editing);editing.imgs.splice(+i,1);adminUI()},
+ async delcat(id){if(!confirm('Delete this category? Its products stay in the store but lose the category.'))return;CL=CL.filter(c=>c.id!=id);setCats(CL);await tryDo(()=>S.saveCats(CL));render();adminUI()},
+ cancel(){editing=null;adminUI()},
+ async soldout(id){const p=P.find(x=>x.id==id);p.soldOut=!p.soldOut;await tryDo(()=>S.save(p));render();adminUI()},
+ async delp(id){if(!confirm('Delete this product permanently?'))return;await tryDo(()=>S.del(id));P=P.filter(p=>p.id!=id);render();adminUI()},
+ async ost(id,b){await tryDo(()=>S.setOrder(id,b.value));O=await S.orders();adminUI()},
+ async delo(id){if(!confirm('Delete this order?'))return;await tryDo(()=>S.delOrder(id));O=await S.orders();adminUI()},
+ async logout(){if(auth)await auth.signOut();isAdmin=false;location.hash='';$('#adm').classList.remove('on')},
+ closeadm(){location.hash='';$('#adm').classList.remove('on')}
+};
+async function tryDo(f){try{await f();toast('Saved')}catch(e){console.error(e);toast('Action failed: '+(e.code||e.message))}}
+document.addEventListener('click',e=>{
+ const c=e.target.closest('[data-cat]');if(c){filter=c.dataset.cat;render()}
+ const b=e.target.closest('[data-a]');if(b&&act[b.dataset.a])act[b.dataset.a](b.dataset.id,b);
+ if(e.target.classList.contains('ov')&&e.target.id!='adm')act.close()
+});
+document.addEventListener('change',e=>{const b=e.target.closest('select[data-a]');if(b)act[b.dataset.a](b.dataset.id,b)});
+let pend=null;
+$('#cf').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));
+ const items=cart.map(c=>{const p=P.find(x=>x.id==c.id);return{id:p.id,name:p.name,price:+p.price,q:c.q,size:c.s||'',color:c.c||''}});
+ const ship=+CFG.shipping||0,total=items.reduce((a,i)=>a+i.price*i.q,0)+ship,no=String(Math.floor(100000+Math.random()*900000));
+ let d=f.phone.replace(/\D/g,'');d=d.startsWith('00')?d.slice(2):d.startsWith('0')?'20'+d.slice(1):d;
+ pend={...f,items,shipping:ship,total,no,wa:d,status:'new',date:new Date().toISOString()};
+ $('#rvb').innerHTML=`<h2>Confirm your order</h2><p class="sub">Order #${no}</p>${items.map(i=>`<div class="row"><div class="g">${i.q}× ${esc(i.name)}${i.size?' ('+esc(i.size)+')':''}${i.color?' – '+esc(i.color):''}</div><b>${money(i.price*i.q)}</b></div>`).join('')}
+ ${ship?`<div class="row"><div class="g">Shipping</div><b>${money(ship)}</b></div>`:''}
+ <p style="font-weight:800;margin:12px 0">Total: ${money(total)} · pay on delivery</p><p class="sub">${esc(f.name)} · ${esc(f.phone)}<br>${esc(f.city)} – ${esc(f.address)}</p>
+ <button class="btn" data-a="confirmorder">Confirm order on WhatsApp</button> <button class="btn l" data-a="backco">Edit</button>`;
+ act.close();$('#rv').classList.add('on')};
+$('#nl').onsubmit=e=>{e.preventDefault();e.target.reset();toast('Thanks for subscribing!')};
+$('#br').innerHTML=[...Array(2)].map(()=>['Puddle & Co.','Cotton Cloud','Bloomkin','Tiny Trails','Maple Kids','Sunnyside','Wildling','Little Oak'].map(b=>`<span>● ${b}</span>`).join('')).join('');
+$('#yr').textContent=new Date().getFullYear();
+
+/* ---------- admin ---------- */
+function route(){if(location.hash=='#admin')openAdmin()}
+addEventListener('hashchange',route);
+async function openAdmin(){
+ $('#adm').classList.add('on');
+ if(isAdmin){try{O=await S.orders()}catch(e){O=[]}}
+ adminUI();
+}
+function adminUI(){
+ const a=$('#ap');
+ if(!isAdmin){a.innerHTML=`<div class="row" style="border:0"><h2 style="flex:1;margin:0">Store admin</h2><button class="btn s l" data-a="closeadm">✕</button></div>
+ <form id="lf" class="f"><div class="full"><label>${db?'Email':'Admin password'}</label>${db?'<input name="u" type="email" required autocomplete="username"><label>Password</label>':''}<input name="p" type="password" required autocomplete="current-password"></div><div class="full"><button class="btn">Sign in</button></div></form>${db?'':'<p class="sub">Demo mode: data is stored only in this browser. Connect Firebase to share it with all visitors.</p>'}`;
+  $('#lf').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));
+   try{if(db)await auth.signInWithEmailAndPassword(f.u,f.p);else if(f.p===CFG.demoPass){isAdmin=true}else throw{message:'Wrong password'};
+    isAdmin=true;O=await S.orders();adminUI()}catch(err){toast(err.message||'Sign-in failed')}};return}
+ const nNew=O.filter(o=>o.status=='new').length;
+ let h=`<div class="row" style="border:0"><h2 style="flex:1;margin:0">Store admin</h2><button class="btn s l" data-a="logout">Sign out</button> <button class="btn s" data-a="closeadm">✕</button></div>
+ <div class="tabs"><button class="chip ${tab=='products'?'on':''}" data-a="atab" data-id="products">Products (${P.length})</button><button class="chip ${tab=='orders'?'on':''}" data-a="atab" data-id="orders">Orders${nNew?` (${nNew} new)`:''}</button><button class="chip ${tab=='cats'?'on':''}" data-a="atab" data-id="cats">Categories (${CL.length})</button></div>`;
+ if(tab=='orders'){
+  h+=O.length?O.map(o=>`<div class="row" style="align-items:flex-start"><div class="g"><b>#${esc(o.no||'')} ${esc(o.name)}</b> · ${esc(o.phone)} ${o.support?'<span class="pill red">Asked for support</span>':''}<br><small>${esc(o.city)} – ${esc(o.address)}${o.notes?' · '+esc(o.notes):''}</small><br>${o.items.map(i=>`${i.q}× ${esc(i.name)}${i.size?' ('+esc(i.size)+')':''}${i.color?' '+esc(i.color):''}`).join(', ')}<br><b>${money(o.total)}</b> <small>${new Date(o.date).toLocaleString()}</small></div>
+   <select data-a="ost" data-id="${o.id}" style="width:auto">${['new','confirmed','shipped','delivered','cancelled'].map(s=>`<option ${o.status==s?'selected':''}>${s}</option>`).join('')}</select><button class="btn s r" data-a="delo" data-id="${o.id}">Delete</button></div>`).join(''):'<p class="sub">No orders yet. They will appear here as soon as a customer checks out.</p>';
+ }else if(tab=='cats'){
+  h+=`<form id="cf2" class="f"><div><label>New category name</label><input name="n" required placeholder="e.g. Shoes"></div><div><label>Emoji</label><input name="e" value="👟"></div><div class="full"><button class="btn">Add category</button></div></form>`+CL.map(c=>`<div class="row"><div class="th">${c.e}</div><div class="g"><b>${esc(c.n)}</b><br><small>${P.filter(p=>p.cat==c.id).length} products</small></div>${c.id=='gifts'?'<small>Used for the Gifts section</small>':`<button class="btn s r" data-a="delcat" data-id="${c.id}">Delete</button>`}</div>`).join('');
+ }else if(editing){const p=editing;
+  h+=`<h3>${p.id?'Edit product':'Add product'}</h3><form id="pf"><div class="f">
+  <div class="full"><label>Product name</label><input name="name" required value="${esc(p.name)}"></div>
+  <div class="full"><label>Description</label><textarea name="desc" rows="3">${esc(p.desc)}</textarea></div>
+  <div><label>Price</label><input name="price" type="number" step="0.01" min="0" required value="${p.price??''}"></div>
+  <div><label>Old price (shows it as a sale)</label><input name="old" type="number" step="0.01" min="0" value="${p.old||''}"></div>
+  <div><label>Category</label><select name="cat">${Object.entries(CATS).map(([k,v])=>`<option value="${k}" ${p.cat==k?'selected':''}>${esc(v[1])}</option>`).join('')}</select></div>
+  <div><label>Age range</label><input name="age" placeholder="Ages 4–6 yrs" value="${esc(p.age)}"></div>
+  <div><label>Sizes (separate with commas)</label><input name="sizes" placeholder="2Y,4Y,6Y" value="${esc(p.sizes)}"></div>
+  <div><label>Colors (separate with commas)</label><input name="colors" placeholder="Blue,Red" value="${esc(p.colors)}"></div>
+  <div class="full"><label>Material and care</label><input name="details" placeholder="100% cotton · Machine washable" value="${esc(p.details)}"></div>
+  <div><label>Stock quantity (empty = unlimited)</label><input name="stock" type="number" min="0" value="${p.stock??''}"></div>
+  <div><label>Badge (optional)</label><input name="badge" placeholder="New, Best seller, -30%" value="${esc(p.badge)}"></div>
+  <div><label>Emoji (shown when there is no photo)</label><input name="emoji" value="${esc(p.emoji||'👕')}"></div>
+  <div class="full"><label>Photos (up to 4, the first one is the main photo)</label><div class="thumbs">${imgs(p).map((u,i)=>`<span style="position:relative"><img src="${u}" alt=""><button type="button" class="btn s r" style="position:absolute;top:-6px;right:-6px;padding:0 7px" data-a="rmimg" data-id="${i}">×</button></span>`).join('')}</div><input type="file" id="pimg" accept="image/*" multiple></div>
+  <div class="full"><label><input type="checkbox" name="soldOut" style="width:auto" ${p.soldOut?'checked':''}> Mark as sold out</label></div></div>
+  <button class="btn">Save product</button> <button type="button" class="btn l" data-a="cancel">Cancel</button></form>`;
+ }else{
+  h+=`<button class="btn" data-a="newp">+ Add product</button>`+P.map(p=>`<div class="row"><div class="th">${imgs(p)[0]?`<img src="${imgs(p)[0]}" alt="">`:p.emoji||'👕'}</div><div class="g"><b>${esc(p.name)}</b> ${out(p)?'<span class="pill red">Sold out</span>':'<span class="pill grn">In stock</span>'}<br><small>${money(p.price)} · ${esc(catn(p))}</small></div>
+  <button class="btn s l" data-a="soldout" data-id="${p.id}">${p.soldOut?'Back in stock':'Mark sold out'}</button><button class="btn s" data-a="edit" data-id="${p.id}">Edit</button><button class="btn s r" data-a="delp" data-id="${p.id}">Delete</button></div>`).join('');
+ }
+ a.innerHTML=h;
+ const pi=$('#pimg');if(pi)pi.onchange=async e=>{readForm(editing);for(const f of e.target.files)if(editing.imgs.length<4)editing.imgs.push(await shrink(f));adminUI()};
+ const pf=$('#pf');if(pf)pf.onsubmit=async e=>{e.preventDefault();const p=readForm({...editing});if(!p.id)p.id=uid();delete p.img;
+  await tryDo(()=>S.save(p));const i=P.findIndex(x=>x.id==p.id);i<0?P.push(p):P[i]=p;editing=null;render();adminUI()};
+ const cf=$('#cf2');if(cf)cf.onsubmit=async e=>{e.preventDefault();const f=new FormData(cf),n=f.get('n').trim(),id=n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||uid();if(CL.some(c=>c.id==id))return toast('That category already exists');CL.push({id,n,e:f.get('e')||'🧸'});setCats(CL);await tryDo(()=>S.saveCats(CL));render();adminUI()};
+}
+function shrink(f){return new Promise(r=>{const i=new Image;i.onload=()=>{const s=Math.min(1,700/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*s;c.height=i.height*s;c.getContext('2d').drawImage(i,0,0,c.width,c.height);r(c.toDataURL('image/jpeg',.8))};i.src=URL.createObjectURL(f)})}
+init();
+</script>
+</body>
+</html>
